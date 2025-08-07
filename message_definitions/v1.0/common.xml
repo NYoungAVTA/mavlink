@@ -7426,6 +7426,14 @@
       <field type="float" name="pitch_rate" invalid="NaN">Pitch angular rate unitless (-1..1, positive: up, negative: down, NaN to be ignored).</field>
       <field type="float" name="yaw_rate" invalid="NaN">Yaw angular rate unitless (-1..1, positive: to the right, negative: to the left, NaN to be ignored).</field>
     </message>
+    <message id="289" name="GIMBAL_DEVICE_SET_ROI">
+      <description>High level message to control the ROI setpoint for a gimbal.</description>
+      <field type="uint8_t" name="target_system">System ID</field>
+      <field type="uint8_t" name="target_component">Component ID</field>
+      <field type="int32_t" name="latitude" units="degE7" invalid="NaN">Latitude of ROI location</field>
+      <field type="int32_t" name="longitude" units="degE7" invalid="NaN">Longitude of ROI location</field>
+      <field type="int16_t" name="altitude" units="m" invalid="[INT16_MIN]">Altitude of ROI location</field>
+    </message>
     <message id="290" name="ESC_INFO">
       <wip/>
       <!-- This message is work-in-progress and it can therefore change. It should NOT be used in stable production environments. -->
